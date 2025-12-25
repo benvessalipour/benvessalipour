@@ -5,8 +5,8 @@
 Electrical Engineering Student from Munich with interest in control theory, signal processing and machine learning. The goal is to apply these concepts to real-world engineering systems.
 
 ## Programming Languages
-- Python
 - C++
+- Python
 - MATLAB
 
 ## SW Tools
