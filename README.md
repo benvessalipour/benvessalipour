@@ -20,5 +20,5 @@ Electrical Engineering Student from Munich with interest in control theory, sign
 - LTSpice
 
 ## Machine Learning
-- TensorFlow
+- PyTorch
 - Scikit
