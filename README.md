@@ -18,5 +18,5 @@ Electrical Engineering Student from Munich with interest in control theory, robo
 - Mujoco
 
 ## Machine Learning
--NumPy
+- NumPy
 - PyTorch
