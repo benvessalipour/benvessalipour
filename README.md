@@ -2,7 +2,7 @@
 
 ## About Me
 
-Electrical Engineering Student from Munich with interest in control theory, signal processing and machine learning. The goal is to apply these concepts to real-world engineering systems.
+Electrical Engineering Student from Munich with interest in control theory, robotics and machine learning. The goal is to apply these concepts to real-world engineering systems.
 
 ## Programming Languages
 - C++
@@ -12,13 +12,11 @@ Electrical Engineering Student from Munich with interest in control theory, sign
 ## SW Tools
 - Visual Studio Code
 - Git
-- Docker
+- Linux
 
-## Engineering
-- Simulink
-- Altium
-- LTSpice
+## Robotics
+- Mujoco
 
 ## Machine Learning
+-NumPy
 - PyTorch
-- Scikit
